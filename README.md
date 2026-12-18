@@ -24,7 +24,7 @@ pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [https://v0.fuel-plus.vercel.app).
 
 ```bash
 pnpm typecheck   # tsc --noEmit
